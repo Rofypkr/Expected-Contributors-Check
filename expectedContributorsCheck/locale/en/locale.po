@@ -7,5 +7,14 @@ msgstr "Adds a numeric field to the submission form to check the expected number
 msgid "plugins.generic.expectedContributorsCheck.label"
 msgstr "Expected Number of Contributors"
 
-msgid "plugins.generic.expectedContributorsCheck.error"
-msgstr "The expected number of contributors does not match the actual number."
+msgid "plugins.generic.expectedContributorsCheck.invalid"
+msgstr "Please enter a valid number greater than 0."
+
+msgid "plugins.generic.expectedContributorsCheck.mismatch"
+msgstr "Expected {$expected} contributor(s), but found {$actual}. Please adjust your contributors list."
+
+msgid "plugins.generic.expectedContributorsCheck.match"
+msgstr "Contributor count matches expectation!"
+
+msgid "plugins.generic.expectedContributorsCheck.serverRequired"
+msgstr "Please specify the expected number of contributors on the Contributors step before submitting."
