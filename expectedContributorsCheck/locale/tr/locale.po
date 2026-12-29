@@ -1,0 +1,20 @@
+msgid "plugins.generic.expectedContributorsCheck.name"
+msgstr "Beklenen Yazar Sayısı Kontrolü"
+
+msgid "plugins.generic.expectedContributorsCheck.description"
+msgstr "Başvuru formuna beklenen katılımcı/yazar sayısını doğrulamak için sayısal bir alan ekler."
+
+msgid "plugins.generic.expectedContributorsCheck.label"
+msgstr "Beklenen Yazar / Katılımcı Sayısı"
+
+msgid "plugins.generic.expectedContributorsCheck.invalid"
+msgstr "Lütfen 0'dan büyük geçerli bir sayı giriniz."
+
+msgid "plugins.generic.expectedContributorsCheck.mismatch"
+msgstr "Beklenen katılımcı sayısı {$expected}, ancak listede {$actual} katılımcı bulunuyor. Lütfen katılımcı listenizi düzenleyiniz."
+
+msgid "plugins.generic.expectedContributorsCheck.match"
+msgstr "Katılımcı sayısı beklenen sayı ile eşleşiyor!"
+
+msgid "plugins.generic.expectedContributorsCheck.serverRequired"
+msgstr "Başvuruyu göndermeden önce lütfen Katılımcılar adımında beklenen katılımcı sayısını belirtiniz."

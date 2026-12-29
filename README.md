@@ -1,37 +1,39 @@
-Plugin Overview
+# Expected Contributors Check
 
-This plugin enhances the submission workflow by introducing a mandatory author-count selection in the submission form. Authors are required to specify the total number of authors, and the system enforces the completion of author metadata to match the declared number. This ensures completeness, accuracy, and consistency of authorship information at the point of submission.
+## Overview
 
-The plugin is particularly useful for journals that require strict control over authorship data and wish to prevent incomplete or inconsistent author listings.
+This plugin adds a required contributor-count field to the OJS submission form and validates that the declared count matches the entered contributor records both in the browser and during final submission.
 
-Compatibility
+## Compatibility
 
-The latest release of this plugin is compatible with the following PKP applications:
+* **Open Journal Systems (OJS) 3.5.0** (Release `1.1.6.0`)
+* *(For OJS 3.4.0 support, use release `1.0.0.0`.)*
 
-Open Journal Systems (OJS) 3.4.0
+## Features
 
-Installation
+* **Contributor Count Input:** Displays a required numeric field on the **Contributors** step of the OJS 3.5 submission wizard.
+* **Step Progression Lock:** Blocks advancing past the **Contributors** step until the actual contributor count matches the expected number.
+* **Server-Side Check:** Stores `expectedContributors` via the submission schema and verifies it on `Submission::validateSubmit`.
+* **Locales:** Includes English (`en`) and Turkish (`tr`) translations.
 
-Upload the plugin package to the following directory in your OJS installation:
+## Installation
 
-plugins/generic/
+1. Download `expectedContributorsCheck-1.1.6.0.tar.gz`.
+2. Log in as a Journal Manager or Site Administrator and open **Settings → Website → Plugins → Upload A New Plugin**.
+3. Upload the `.tar.gz` file, click **Save**, and enable **Expected Contributors Check** under **Generic Plugins**.
 
-Log in as a Journal Manager or Site Administrator.
+## AI Contribution Disclosure & Credits
 
-Navigate to:
+In accordance with the [PKP Policy on AI Contributions to Software](https://pkp.sfu.ca/pkp-policy-ai/):
 
-Settings → Website → Plugins
+* **Primary AI Coder:** Google Gemini (AI Assistant) generated the OJS 3.5 migration, server-side validation hooks, Vue 3 DOM integration, and Turkish localization.
+* **Human-in-the-Loop & Maintainer:** Uğur Koçak (`@drugurkocak`) directed the requirements, reviewed all generated code for quality and security, and verified functionality on a live OJS 3.5.0 installation.
+* **Original Author:** Dr. Rohaan (`@Rofypkr`) — original OJS 3.4 plugin architecture.
 
-Click Save.
-The plugin will be installed and available for activation.
+## License
 
-Enable the plugin from the Generic Plugins list.
+Distributed under the GNU General Public License v3.0 (GPL-3.0).
 
-License
+## Copyright
 
-This plugin is distributed under the GNU General Public License v3.0 (GPL-3.0).
-
-Copyright
-
-© 2020–2030
-ICR Publications Ltd (UK)
+© 2020–2030 ICR Publications Ltd (UK)
