@@ -1,0 +1,34 @@
+name: Build and Publish OJS Plugin Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Read version from version.xml
+        id: version
+        run: |
+          RELEASE=$(grep -oP '(?<=<release>)[^<]+' expectedContributorsCheck/version.xml)
+          echo "release=$RELEASE" >> $GITHUB_OUTPUT
+
+      - name: Package OJS plugin archive
+        run: |
+          tar --exclude='.DS_Store' --exclude='._*' --exclude='.git*' --exclude='*.zip' \
+            -czvf expectedContributorsCheck-${{ steps.version.outputs.release }}.tar.gz \
+            expectedContributorsCheck
+
+      - name: Upload archive to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: expectedContributorsCheck-${{ steps.version.outputs.release }}.tar.gz
+          generate_release_notes: true
